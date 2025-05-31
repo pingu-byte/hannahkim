@@ -105,7 +105,7 @@
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
 
   &:hover {
-    transform: scale(1.03);
+    transform: scale(1.01);
   }
 
   img {
@@ -117,7 +117,7 @@
   }
 
   &:hover img {
-    filter: brightness(1.1); // Brighter image on hover
+    filter: brightness(1.1);
   }
 
   &::before {
