@@ -74,11 +74,22 @@
   -webkit-overflow-scrolling: touch;
   padding-bottom: 20px;
 
+  // 🟢 Show the scrollbar
   &::-webkit-scrollbar {
-    display: none; // Chrome/Safari
+    height: 10px;
   }
 
-  scrollbar-width: none; // Firefox
+  &::-webkit-scrollbar-thumb {
+    background: #999;
+    border-radius: 5px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: #e0e0e0;
+  }
+
+  scrollbar-width: thin; // Firefox
+  scrollbar-color: #999 #e0e0e0;
 }
 
 .project-card {
@@ -108,7 +119,7 @@
     content: "";
     position: absolute;
     inset: 0;
-    background: rgba(0, 0, 0, 0.45); // dark overlay
+    background: rgba(0, 0, 0, 0.45);
     z-index: 1;
   }
 
@@ -147,7 +158,6 @@
   cursor: pointer;
   transition: transform 0.2s;
   z-index: 10;
-
   color: black;
   text-shadow: 0 0 4px rgba(255, 255, 255, 0.4);
 
@@ -164,15 +174,59 @@
   }
 }
 
-/* 🌙 Dark mode: white arrows */
 @media (prefers-color-scheme: dark) {
   .scroll-btn {
     color: white;
     text-shadow: 0 0 4px rgba(0, 0, 0, 0.5);
   }
+
+  .project-card-container {
+    &::-webkit-scrollbar-thumb {
+      background: #888;
+    }
+
+    &::-webkit-scrollbar-track {
+      background: #333;
+    }
+
+    scrollbar-color: #888 #333;
+  }
+
+  .scroll-dots .dot {
+    background-color: #555;
+  }
+
+  .scroll-dots .dot.active {
+    background-color: white;
+  }
 }
 
-/* 📱 Responsive design */
+.dark-mode .scroll-btn {
+  color: white;
+  text-shadow: 0 0 4px rgba(0, 0, 0, 0.5);
+}
+
+.scroll-dots {
+  margin-top: 20px;
+  text-align: center;
+
+  .dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    margin: 0 6px;
+    background-color: #333;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    transform: scale(1);
+  }
+
+  .dot.active {
+    background-color: #bbb;
+    transform: scale(1);
+  }
+}
+
 @media screen and (max-width: 768px) {
   .projects-section {
     padding: 5%;

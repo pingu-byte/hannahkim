@@ -79,7 +79,9 @@
 // export default Project;
 
 
-import React, { useRef } from "react";
+// Project.tsx
+// Project.tsx
+import React, { useRef, useState, useEffect } from "react";
 import mock01 from '../assets/images/mock01.png';
 import mock02 from '../assets/images/mock02.png';
 import mock03 from '../assets/images/mock03.png';
@@ -136,11 +138,11 @@ const projects = [
 
 function Project() {
   const scrollRef = useRef<HTMLDivElement>(null);
+  const [currentPage, setCurrentPage] = useState(0);
 
   const scroll = (direction: "left" | "right") => {
     const container = scrollRef.current;
     if (!container) return;
-
     const scrollAmount = 400;
     container.scrollBy({
       left: direction === "left" ? -scrollAmount : scrollAmount,
@@ -148,12 +150,31 @@ function Project() {
     });
   };
 
+  const handleScroll = () => {
+    const container = scrollRef.current;
+    if (!container) return;
+
+    const scrollLeft = container.scrollLeft;
+    const scrollWidth = container.scrollWidth;
+    const clientWidth = container.clientWidth;
+    const scrollRatio = scrollLeft / (scrollWidth - clientWidth);
+
+    setCurrentPage(scrollRatio < 0.5 ? 0 : 1);
+  };
+
+  useEffect(() => {
+    const container = scrollRef.current;
+    if (!container) return;
+    container.addEventListener("scroll", handleScroll);
+    return () => container.removeEventListener("scroll", handleScroll);
+  }, []);
+
   return (
     <div className="projects-section">
       <h1>Personal Projects</h1>
       <div className="project-scroll-wrapper">
         <button className="scroll-btn left" onClick={() => scroll("left")}>&#x276E;</button>
-        <div className="project-card-container" ref={scrollRef}>
+        <div className="project-card-container with-scrollbar" ref={scrollRef}>
           {projects.map((project, i) => (
             <a className="project-card" href={project.url} target="_blank" rel="noreferrer" key={i}>
               <img src={project.img} alt={project.title} />
@@ -165,6 +186,14 @@ function Project() {
           ))}
         </div>
         <button className="scroll-btn right" onClick={() => scroll("right")}>&#x276F;</button>
+      </div>
+      <div className="scroll-dots">
+        {[0, 1].map((index) => (
+          <div
+            key={index}
+            className={`dot ${currentPage === index ? "active" : ""}`}
+          />
+        ))}
       </div>
     </div>
   );
