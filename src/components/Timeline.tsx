@@ -8,23 +8,23 @@ import '../assets/styles/Timeline.scss'
 
 function Timeline() {
   return (
-    <div id="history">
+    <div id="careers">
       <div className="items-container">
         <h1>Career History</h1>
           <VerticalTimeline>
 
           <VerticalTimelineElement
-            className="vertical-timeline-element--work"
-            date="2025 - present"
-            iconStyle={{ background: '#4356A2', color: 'rgb(39, 40, 34)' }}
-            icon={<FontAwesomeIcon icon={faBriefcase} />}
-          >
-            <h3 className="vertical-timeline-element-title">Research Scholar</h3>
-            <h4 className="vertical-timeline-element-subtitle">Massive Data Institute</h4>
-            <p>
-              Frontend Development, Backend Development, User Experience, Team Leading
-            </p>
-          </VerticalTimelineElement>
+              className="vertical-timeline-element--work"
+              date="2025 - present"
+              iconStyle={{ background: '#4356A2', color: 'rgb(39, 40, 34)' }}
+              icon={<FontAwesomeIcon icon={faGraduationCap} />}
+            >
+              <h3 className="vertical-timeline-element-title">Research Scholar</h3>
+              <h4 className="vertical-timeline-element-subtitle">Massive Data Institute</h4>
+              
+            </VerticalTimelineElement>
+
+
           <VerticalTimelineElement
               className="vertical-timeline-element--work"
               date="2023 - 2025"
@@ -33,9 +33,7 @@ function Timeline() {
             >
               <h3 className="vertical-timeline-element-title">Georgetown University</h3>
               <h4 className="vertical-timeline-element-subtitle">Master of Science in Data Sceince in Analytics</h4>
-              <p>
-                Full-stack Development, API Development, User Experience
-              </p>
+              
             </VerticalTimelineElement>
           <VerticalTimelineElement
             className="vertical-timeline-element--work"
@@ -45,9 +43,7 @@ function Timeline() {
           >
             <h3 className="vertical-timeline-element-title">Technical IT Analyst</h3>
             <h4 className="vertical-timeline-element-subtitle">Medtronic</h4>
-            <p>
-              Full-stack Development, API Development, User Experience
-            </p>
+            
           </VerticalTimelineElement>
 
           <VerticalTimelineElement
@@ -58,9 +54,7 @@ function Timeline() {
           >
             <h3 className="vertical-timeline-element-title">Gachon University</h3>
             <h4 className="vertical-timeline-element-subtitle">Software Engineering</h4>
-            <p>
-              Full-stack Development, API Development, User Experience
-            </p>
+            
           </VerticalTimelineElement>
 
           <VerticalTimelineElement
@@ -71,9 +65,7 @@ function Timeline() {
           >
             <h3 className="vertical-timeline-element-title">Java Software Engineer</h3>
             <h4 className="vertical-timeline-element-subtitle">HealthMax</h4>
-            <p>
-              Automation, Data Governance, Statistical Analysis
-            </p>
+            
           </VerticalTimelineElement>
         </VerticalTimeline>
       </div>

@@ -1,38 +1,120 @@
 .vertical-timeline span {
-    color: white;
-    font-family: 'Courier Prime', monospace;
+  color: white;
+  font-family: 'Courier Prime', monospace;
 }
 
 .vertical-timeline p {
-    color: rgb(39, 40, 34);
+  color: rgb(39, 40, 34);
 }
 
 .vertical-timeline-element p {
-    color: rgb(39, 40, 34);
+  color: rgb(39, 40, 34);
 }
 
 .vertical-timeline-element h3 {
-    color: rgb(39, 40, 34);
+  color: rgb(39, 40, 34);
 }
 
 .vertical-timeline-element h4 {
-    color: rgb(39, 40, 34);
+  color: rgb(39, 40, 34);
 }
 
 .vertical-timeline-element span {
-    color: rgb(39, 40, 34);
+  color: rgb(39, 40, 34);
 }
 
 .vertical-timeline-element .vertical-timeline-element-date {
-    color: white;
+  color: white;
 }
 
 .svg-inline--fa {
-    color: white;
+  color: white;
+}
+
+/* Timeline entry styling - this targets the entire bubble */
+.timeline-entry .vertical-timeline-element-content {
+  position: relative;
+  min-height: 120px;
+  border-radius: 6px;
+  background: white;
+  box-shadow: 0 3px 0 #ddd;
+  transition: all 0.4s ease-in-out;
+  overflow: hidden;
+}
+
+/* Remove the arrow */
+.timeline-entry .vertical-timeline-element-content::before {
+  display: none !important;
+}
+
+.timeline-entry .vertical-timeline-element-content::after {
+  display: none !important;
+}
+
+/* Hover state - transform to square with blue background */
+.timeline-entry:hover .vertical-timeline-element-content {
+  border-radius: 0; /* Make it square */
+  background: #4356A2;
+  box-shadow: 0 3px 0 #2a3d7a;
+}
+
+/* Content containers */
+.timeline-content-front,
+.timeline-content-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  padding: 18px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  transition: opacity 0.4s ease-in-out;
+}
+
+/* Front content (default view) */
+.timeline-content-front {
+  opacity: 1;
+  z-index: 2;
+}
+
+/* Back content (explanation) */
+.timeline-content-back {
+  opacity: 0;
+  color: white;
+  text-align: center;
+  z-index: 1;
+}
+
+/* Hover effects - fade between front and back */
+.timeline-entry:hover .timeline-content-front {
+  opacity: 0;
+}
+
+.timeline-entry:hover .timeline-content-back {
+  opacity: 1;
+}
+
+/* Text styling for back content */
+.timeline-content-back p {
+  color: white !important;
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.4;
 }
 
 @media screen and (max-width: 1170px) {
-    .vertical-timeline-element .vertical-timeline-element-date {
-        color: rgb(39, 40, 34);
-    }
+  .vertical-timeline-element .vertical-timeline-element-date {
+    color: rgb(39, 40, 34);
+  }
+  
+  .timeline-entry .vertical-timeline-element-content {
+    min-height: 100px;
+  }
+  
+  .timeline-content-back p {
+    font-size: 0.8rem;
+  }
 }

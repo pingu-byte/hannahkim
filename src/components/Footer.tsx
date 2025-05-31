@@ -10,7 +10,7 @@ function Footer() {
         <a href="https://github.com/hannah-hana-kim" target="_blank" rel="noreferrer"><GitHubIcon/></a>
         <a href="https://www.linkedin.com/in/hannah-hana-kim/" target="_blank" rel="noreferrer"><LinkedInIcon/></a>
       </div>
-      <p>A portfolio designed & built by <a href="https://github.com/hannah-hana-kim" target="_blank" rel="noreferrer">Hannah Kim</a></p>
+      
     </footer>
   );
 }

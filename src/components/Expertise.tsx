@@ -6,35 +6,24 @@ import { faReact, faDocker, faPython, faAndroid  } from '@fortawesome/free-brand
 import Chip from '@mui/material/Chip';
 import '../assets/styles/Expertise.scss';
 
-// const labelsFirst = [
-//     "React",
-//     "TypeScript",
-//     "JavaScript",
-//     "HTML5",
-//     "CSS3",
-//     "SASS",
-//     "Flask",
-//     "Python",
-//     "SQL",
-//     "PostgreSQL",
-//     "Postman"
-// ];
-
 const labelsFirst = [
     "Python",
     "SQL",
+    "NoSQL",
     "R",
     "Java",
-    "C"
+    "C",
+    "MATLAB",
 ];
 
 const labelsSecond = [
     "Git",
     "GitHub Actions",
+    "Linux",
     "Docker",
     "AWS",
     "Azure",
-    "Linux",
+    "Spark",
     "MLFlow",
     "Selenium",
 ];
@@ -45,12 +34,15 @@ const labelsThird = [
     "Hugging Face",
     "Retrieval-Augmented Generation",
     "Streamlit",
+
 ];
 
 const labelsForth = [
     "React.js",
     "Javascript",
     "Typescript",
+    "Flask",
+    "Android Studio",
 ];
 
 const labelsFifth = [

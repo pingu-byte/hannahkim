@@ -170,7 +170,7 @@ function Project() {
   }, []);
 
   return (
-    <div className="projects-section">
+      <div id="projects" className="projects-section"> 
       <h1>Personal Projects</h1>
       <div className="project-scroll-wrapper">
         <button className="scroll-btn left" onClick={() => scroll("left")}>&#x276E;</button>
