@@ -40,7 +40,7 @@
   background: white;
   box-shadow: 0 3px 0 #ddd;
   cursor: pointer;
-  transition: all 0.5s ease-in-out;
+  transition: min-height 0.3s ease-in-out;
 }
 
 /* Hide detailed content by default */
@@ -48,8 +48,9 @@
   opacity: 0;
   max-height: 0;
   overflow: hidden;
-  transition: opacity 0.5s ease-in-out, max-height 0.5s ease-in-out;
+  transition: opacity 0.3s ease-in-out, max-height 0.3s ease-in-out, padding-top 0.3s ease-in-out;
   margin: 0;
+  padding-top: 0;
 }
 
 /* Keep titles and subtitles visible */
@@ -62,8 +63,8 @@
 /* Show content on hover */
 .vertical-timeline-element-content:hover p {
   opacity: 1;
-  max-height: 200px;
-  margin-top: 10px;
+  max-height: 150px;
+  padding-top: 10px;
 }
 
 /* Expand box height on hover */
