@@ -9,7 +9,6 @@ This simple portfolio template is designed to showcase your past projects, caree
 
 ## Features
 
-✅ Open source (free to use, no attribution required)  
 ✅ Responsive design & mobile-friendly  
 ✅ Supports both dark and light modes  
 ✅ Highly customizable multi-component layout  
