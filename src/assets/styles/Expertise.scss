@@ -1,3 +1,4 @@
+// Skills Container
 .skills-container {
   padding: 5% 10%;
   display: flex;
@@ -7,20 +8,20 @@
   svg {
     color: white;
   }
+
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 50px;
+
+    .skill {
+      align-items: center;
+      text-align: left;
+    }
+  }
 }
 
-.skills-container .skills-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  grid-gap: 50px;
-}
-
-.skills-container .skills-grid .skill {
-  align-items: center;
-  text-align: left;
-}
-
-/* Default chip style (optional fallback) */
+// Chip Styles
 .chip.MuiChip-root {
   font-size: 0.8rem !important;
   height: 25px !important;
@@ -42,42 +43,18 @@
     color: white;
     padding-right: 10px;
   }
-}
 
-.flex-chips .MuiChip-root {
-  margin-right: 0.5em;
-}
-
-.flex-chips .MuiChip-outlined {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
-    monospace;
-}
-
-/* LIGHT MODE STYLES */
-.light-mode .chip.MuiChip-root {
-  background-color: white !important;
-  color: rgb(39, 40, 34) !important;
-  border: 1px solid rgb(39, 40, 34) !important;
-
-  span {
-    color: rgb(39, 40, 34) !important;
+  .MuiChip-root {
+    margin-right: 0.5em;
   }
 
-  svg {
-    color: rgb(39, 40, 34) !important;
+  .MuiChip-outlined {
+    font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New", monospace;
   }
 }
 
-.light-mode .flex-chips .MuiChip-outlined {
-  background-color: #e0e0e0 !important;
-}
-
-.light-mode .flex-chips .MuiChip-outlined span {
-  color: rgb(39, 40, 34) !important;
-}
-
-/* DARK MODE STYLES */
-.dark-mode .chip.MuiChip-root {
+// Dark Mode (default)
+.chip.MuiChip-root {
   background-color: transparent !important;
   color: white !important;
   border: 1px solid white !important;
@@ -91,27 +68,49 @@
   }
 }
 
-/* Responsive design */
-@media screen {
-  @media (max-width: 768px) {
-    .skills-container {
-      display: block;
-      padding-left: 5%;
-      padding-right: 5%;
+// Light Mode
+.light-mode {
+  .chip.MuiChip-root {
+    background-color: transparent !important;
+    color: #000 !important;
+    border: 1px solid #000 !important;
+
+    span {
+      color: #000 !important;
     }
 
-    .skills-container .skills-grid {
-      display: initial;
-    }
-
-    .skills-container .skills-grid .skill {
-      padding-bottom: 5%;
+    svg {
+      color: #000 !important;
     }
   }
 
-  @media (max-width: 567px) {
-    .skills {
-      font-size: 12px;
+  .flex-chips .MuiChip-outlined {
+    background-color: transparent !important;
+
+    span {
+      color: #000 !important;
     }
+  }
+}
+
+// Responsive Design
+@media (max-width: 768px) {
+  .skills-container {
+    display: block;
+    padding: 5%;
+
+    .skills-grid {
+      display: initial;
+
+      .skill {
+        padding-bottom: 5%;
+      }
+    }
+  }
+}
+
+@media (max-width: 567px) {
+  .skills {
+    font-size: 12px;
   }
 }
