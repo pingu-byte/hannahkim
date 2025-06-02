@@ -75,6 +75,21 @@ You can choose your preferred service (e.g., [Netlify](https://www.netlify.com/)
     npm run deploy
     ```
 
+    **Alternative way to deploy**
+    Run the following commands to deploy your app:
+
+    ```bash
+    cd build
+    git init
+    git add .
+    git commit -m "Deploying to GitHub Pages"
+    git branch -M gh-pages
+    git remote add origin `https://yourusername.github.io/your-repo-name.git`
+    git push -f origin gh-pages
+    ```
+    Replace `yourusername` with your GitHub username and `your-repo-name` with the name of your GitHub repository.
+
 4. **Access Your Deployed App**
 
     After successfully deploying, you can access your app at `https://yourusername.github.io/your-repo-name`.
+
