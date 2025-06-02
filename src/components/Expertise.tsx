@@ -39,6 +39,7 @@ const labelsThird = [
 ];
 
 const labelsForth = [
+    "Quarto",
     "React.js",
     "Javascript",
     "Typescript",

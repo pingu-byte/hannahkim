@@ -69,27 +69,33 @@ You can choose your preferred service (e.g., [Netlify](https://www.netlify.com/)
 
 3. **Deploy to GitHub Pages**
 
-    Run the following command to deploy your app:
-
+    **Method 1: Using gh-pages package (Recommended)**
+    
+    First install gh-pages:
+    ```bash
+    npm install --save-dev gh-pages
+    ```
+    
+    Then run the deployment command:
     ```bash
     npm run deploy
     ```
 
-    **Alternative way to deploy**
-    Run the following commands to deploy your app:
-
+    **Method 2: Manual deployment**
+    
+    Build and deploy manually:
     ```bash
+    npm run build
     cd build
     git init
     git add .
     git commit -m "Deploying to GitHub Pages"
     git branch -M gh-pages
-    git remote add origin "https://hannah-hana-kim.github.io/hannahkim.git"
+    git remote add origin https://github.com/hannah-hana-kim/hannahkim.git
     git push -f origin gh-pages
     ```
-    Replace `yourusername` with your GitHub username and `your-repo-name` with the name of your GitHub repository.
 
 4. **Access Your Deployed App**
 
-    After successfully deploying, you can access your app at `https://yourusername.github.io/your-repo-name`.
+    After successfully deploying, you can access your app at `https://hannah-hana-kim.github.io/hannahkim`.
 
