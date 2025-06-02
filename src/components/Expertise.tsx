@@ -11,6 +11,7 @@ const labelsFirst = [
     "SQL",
     "NoSQL",
     "R",
+    "STATA",
     "Java",
     "C",
     "MATLAB",
