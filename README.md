@@ -84,7 +84,7 @@ You can choose your preferred service (e.g., [Netlify](https://www.netlify.com/)
     git add .
     git commit -m "Deploying to GitHub Pages"
     git branch -M gh-pages
-    git remote add origin `https://yourusername.github.io/your-repo-name.git`
+    git remote add origin "https://hannah-hana-kim.github.io/hannahkim.git"
     git push -f origin gh-pages
     ```
     Replace `yourusername` with your GitHub username and `your-repo-name` with the name of your GitHub repository.
