@@ -201,14 +201,14 @@
 .dark-mode {
   .project-card-container {
     &::-webkit-scrollbar-thumb {
-      background: #888;
+      background: #bbb;
     }
 
     &::-webkit-scrollbar-track {
-      background: #333;
+      background: #555;
     }
 
-    scrollbar-color: #888 #333;
+    scrollbar-color: #bbb #555;
   }
 }
 

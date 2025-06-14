@@ -12,6 +12,7 @@ const labelsFirst = [
     "NoSQL",
     "R",
     "STATA",
+    "SAS",
     "Java",
     "C",
     "MATLAB",
@@ -26,6 +27,7 @@ const labelsSecond = [
     "Azure",
     "Spark",
     "MLFlow",
+    "CI/CD",
     "Selenium",
 ];
 
@@ -52,6 +54,7 @@ const labelsFifth = [
     "Power BI",
     "Looker",
     "Databricks",
+    "A/B Testing"
 ];
 
 const labelsSixth = [

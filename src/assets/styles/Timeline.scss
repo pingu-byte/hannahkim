@@ -44,7 +44,8 @@
 }
 
 /* Hide detailed content by default */
-.vertical-timeline-element-content p {
+.vertical-timeline-element-content p,
+.vertical-timeline-element-content ul {
   opacity: 0;
   max-height: 0;
   overflow: hidden;
@@ -61,7 +62,8 @@
 }
 
 /* Show content on hover */
-.vertical-timeline-element-content:hover p {
+.vertical-timeline-element-content:hover p,
+.vertical-timeline-element-content:hover ul {
   opacity: 1;
   max-height: 250px;
   padding-top: 10px;

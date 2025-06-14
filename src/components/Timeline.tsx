@@ -23,7 +23,10 @@ function Timeline() {
               <h4 className="vertical-timeline-element-subtitle">Massive Data Institute</h4>
             </div>
             <div className="timeline-content-back">
-              <p>Improved the Faithfill diffusion-based inpainting model by integrating a one-shot learning pipeline with LoRA, which reduced backpropagation errors by 6% and enabled restoration of over 13K damaged images using a single reference image. Enhanced model performance by curating multi-view inputs through the extraction of 50 representative frames from 2K videos across 1K categories.</p>
+              <ul>
+                <li>Enhanced diffusion-based inpainting model with Low-Rank Adaptor (LoRA) integration, reducing backpropagation errors by 6%.</li>
+                <li>Optimized model performance through strategic multi-view input curation from 2K videos.</li>
+              </ul>
             </div>
           </VerticalTimelineElement>
 
@@ -38,7 +41,7 @@ function Timeline() {
               <h4 className="vertical-timeline-element-subtitle">Master of Science in Data Science and Analytics</h4>
             </div>
             <div className="timeline-content-back">
-              <p>Pursued a Master’s in Data Science and Analytics, leading multiple AI and machine learning projects focused on computer vision, NLP, and recommender systems. Applied advanced statistical methods and cloud-based tools to solve real-world problems and presented findings to technical and non-technical audiences.</p>
+              <p>Advanced coursework in machine learning, computer vision, and NLP. Led AI projects using cloud platforms, machine learning, statistical modeling, and etc. to solve real-world data challenges.</p>
             </div>
 
           </VerticalTimelineElement>
@@ -54,7 +57,10 @@ function Timeline() {
               <h4 className="vertical-timeline-element-subtitle">Medtronic</h4>
             </div>
             <div className="timeline-content-back">
-              <p>Drove operational improvements by reducing onboarding setup time by 20 hours per week and cutting faulty product rates by 7% through vendor coordination. Delivered high-quality IT support to 600+ users with a 98% NPS, consistently exceeding SLA targets. Influenced decision-making by presenting actionable insights to stakeholders using data translated through Excel.</p>
+              <ul>
+                <li>Supported software and hardware issues for more than 600 people, maintaining a 98% of Net Promotor Score (NPS) and resolved 95% of support tickets within Service Level Agreement (SLA) target of 8 hours.</li> 
+                <li>Repeatedly presented user support and system issues trends to key stakeholders, translating data into digestible content using Microsoft Excel and Power BI.</li>
+              </ul>
             </div>
           </VerticalTimelineElement>
 
@@ -69,7 +75,7 @@ function Timeline() {
               <h4 className="vertical-timeline-element-subtitle">Bachelor of Engineering in Software Engineering</h4>
             </div>
             <div className="timeline-content-back">
-              <p>Earned a Bachelor's degree in Software Engineering, building a strong foundation in computer science, programming, and system architecture. Gained hands-on experience through academic projects and coursework in algorithms, databases, and software development, laying the groundwork for advanced work in data science and AI.</p>
+              <p>Strong foundation in software engineering principles, algorithms, and system design. Hands-on experience with programming languages (Java, C) and database management.</p>
             </div>
           </VerticalTimelineElement>
 
@@ -84,7 +90,11 @@ function Timeline() {
               <h4 className="vertical-timeline-element-subtitle">HealthMax</h4>
             </div>
             <div className="timeline-content-back">
-              <p>Developed Java-based healthcare applications with focus on patient data management systems. Implemented secure coding practices and collaborated on agile development teams.</p>
+              <ul>
+                <li>Implemented Java and Android-Studio based healthcare applications with focus on patient data management systems.</li>
+                <li>Engineered users' credential information update code using Java Spring Boot and decreased retrieval speed from 300ms to 270ms; derived this result from A/B testing tool.</li>
+                <li>Decreased critical user access issues for Indonesian branch website by overhauling the backend logic.</li>
+              </ul>
             </div>
           </VerticalTimelineElement>
         </VerticalTimeline>
