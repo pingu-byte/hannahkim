@@ -6,6 +6,7 @@ import mock04 from '../assets/images/mock04.png';
 import mock05 from '../assets/images/mock05.png';
 import mock06 from '../assets/images/mock06.png';
 import mock07 from '../assets/images/mock07.png';
+import mock08 from '../assets/images/mock08.png';
 import '../assets/styles/Project.scss';
 
 const projects = [
@@ -13,7 +14,7 @@ const projects = [
     title: "Intelligent Outfit Matching",
     subtitle: "A Retrieval-Augmented Generation AI Stylist that Understands Your Wardrobe.",
     img: mock01,
-    url: "https://keyvanip.github.io/CASUAL.AI/",
+    url: "https://hannah-hana-kim.github.io/CASUAL.AI/",
   },
   {
     title: "The Data Behind the Stream",
@@ -38,6 +39,12 @@ const projects = [
     subtitle: "A Global Look at Food Insecurity, Health, and Inequality.",
     img: mock05,
     url: "https://hannah-hana-kim.github.io/DSAN-5200-project-2/",
+  },
+  {
+    title: "Travel Plans on Linked Paths",
+    subtitle: "Exploring customer itineraries through nested list structures.",
+    img: mock08,
+    url: "https://hannahkim.georgetown.domains/DSAN-5500/_site/",
   },
   {
     title: "Emissions and Vanishing Wild",
