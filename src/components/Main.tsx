@@ -1,6 +1,7 @@
 import React from "react";
 import GitHubIcon from '@mui/icons-material/GitHub';
 import LinkedInIcon from '@mui/icons-material/LinkedIn';
+import ResumeIcon from '@mui/icons-material/Article';
 import '../assets/styles/Main.scss';
 import myImage from '../assets/images/my_image.png';
 
@@ -17,6 +18,8 @@ function Main() {
           <div className="social_icons">
             <a href="https://github.com/hannah-hana-kim" target="_blank" rel="noreferrer"><GitHubIcon/></a>
             <a href="https://www.linkedin.com/in/hannah-hana-kim/" target="_blank" rel="noreferrer"><LinkedInIcon/></a>
+            <a href="../public/Hannah_Kim_resume.pdf" target="_blank" 
+            rel="noreferrer"><ResumeIcon/></a>
           </div>
           <h1>Hannah Kim</h1>
           <p>Data Scientist | Data Analyst | Data Engineer</p>
