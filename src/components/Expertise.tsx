@@ -16,6 +16,7 @@ const labelsFirst = [
     "Java",
     "C",
     "MATLAB",
+    "A/B Testing",
 ];
 
 const labelsSecond = [
@@ -54,7 +55,7 @@ const labelsFifth = [
     "Power BI",
     "Looker",
     "Databricks",
-    "A/B Testing"
+    
 ];
 
 const labelsSixth = [
