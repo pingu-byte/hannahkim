@@ -14,7 +14,7 @@ const projects = [
     title: "Intelligent Outfit Matching",
     subtitle: "A Retrieval-Augmented Generation AI Stylist that Understands Your Wardrobe.",
     img: mock01,
-    url: "https://hannah-hana-kim.github.io/CASUAL.AI/",
+    url: "https://keyvanip.github.io/CASUAL.AI/",
   },
   {
     title: "The Data Behind the Stream",
