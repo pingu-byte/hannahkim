@@ -1,7 +1,6 @@
 import React from "react";
 import GitHubIcon from '@mui/icons-material/GitHub';
 import LinkedInIcon from '@mui/icons-material/LinkedIn';
-import ResumeIcon from '@mui/icons-material/Article';
 import '../assets/styles/Main.scss';
 import myImage from '../assets/images/my_image.png';
 
