@@ -20,7 +20,7 @@ const projects = [
     title: "The Data Behind the Stream",
     subtitle: "TV Show Popularity and Viewer Behavior Analysis.",
     img: mock02,
-    url: "https://hannahkim.georgetown.domains/tv-shows-analytics/docs/intro.html",
+    url: "https://thedatabehindthestreams.netlify.app/intro.html",
   },
   {
     title: "Watts & Whys",
@@ -32,7 +32,7 @@ const projects = [
     title: "Climate Influence on Ecosystem Health",
     subtitle: "A Comprehensive Study on Utah’s National Parks.",
     img: mock04,
-    url: "https://hannahkim.georgetown.domains/DSAN-2024-Scholarship/",
+    url: "https://pepperbutton.netlify.app/",
   },
   {
     title: "Beyond Calories and Borders",
@@ -44,13 +44,13 @@ const projects = [
     title: "Travel Plans on Linked Paths",
     subtitle: "Exploring customer itineraries through nested list structures.",
     img: mock08,
-    url: "https://hannahkim.georgetown.domains/DSAN-5500/_site/",
+    url: "https://bejewelled-cocada-219d84.netlify.app/linked_list.html",
   },
   {
     title: "Emissions and Vanishing Wild",
     subtitle: "A Dashboard on Wildlife Threats and Pollution.",
     img: mock06,
-    url: "https://hannahkim.georgetown.domains/5000-website/_site/introduction.html",
+    url: "https://emissionsandvanishingwild.netlify.app/",
   },
   {
     title: "New Face: Chat Smarter, Connect Students",
