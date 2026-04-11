@@ -44,7 +44,7 @@ const projects = [
     title: "Travel Plans on Linked Paths",
     subtitle: "Exploring customer itineraries through nested list structures.",
     img: mock08,
-    url: "https://bejewelled-cocada-219d84.netlify.app/linked_list.html",
+    url: "https://dsan5500.netlify.app/linked_list.html",
   },
   {
     title: "Emissions and Vanishing Wild",
