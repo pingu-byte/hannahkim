@@ -143,3 +143,30 @@ a:hover { color: var(--pink); }
 .contact { background: var(--night); color: var(--text); padding: 64px var(--side); }
 .email { display: inline-block; margin-top: 14px; font-size: clamp(20px, 3vw, 28px); font-weight: 900; overflow-wrap: anywhere; }
 .contact a:hover { color: var(--pink); }
+
+/* Smaller sizes on computers. Phones keep their own sizes. */
+@media (min-width: 701px) {
+  body { font-size: 15px; }
+  h2 { font-size: clamp(26px, 3.2vw, 36px); }
+  h3 { font-size: 18px; }
+
+  /* Home */
+  .hello { gap: 32px; }
+  .hello img { width: 160px; }
+  .hello h1 { font-size: clamp(40px, 5.6vw, 70px); }
+  .role { font-size: 20px; }
+  .role + p { font-size: 17px; }
+
+  /* Projects */
+  .row { gap: 20px; }
+  .card { width: 280px; }
+  .card img, .no-image { height: 170px; }
+  .no-image { font-size: 30px; }
+  .card .tools { font-size: 13px; }
+  .projects button { width: 40px; height: 40px; font-size: 18px; }
+
+  /* Experience and contact */
+  .number strong { font-size: clamp(36px, 5.6vw, 72px); }
+  .job h3 { font-size: 22px; }
+  .email { font-size: 22px; }
+}
