@@ -17,9 +17,9 @@ export default function Home() {
           <p className="role">{me.role}</p>
           <p>{me.intro}</p>
           <p className="links">
-            <a className="button" href={me.resume}>Resume</a>
-            <a href={me.github}>GitHub</a>
-            <a href={me.linkedin}>LinkedIn</a>
+            <a className="button" href={me.resume} target="_blank" rel="noreferrer">Resume</a>
+            <a href={me.github} target="_blank" rel="noreferrer">GitHub</a>
+            <a href={me.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>
           </p>
         </div>
       </div>

@@ -33,7 +33,7 @@ export default function Projects() {
             <h3>{project.title}</h3>
             <p>{project.summary}</p>
             <p className="tools">{project.tools.join(', ')}</p>
-            {project.link && <a href={project.link}>Visit project</a>}
+            {project.link && <a href={project.link} target="_blank" rel="noreferrer">Visit project</a>}
           </article>
         ))}
       </div>
