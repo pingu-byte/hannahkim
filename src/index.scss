@@ -1,156 +1,73 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
-    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  font-size: 1.1rem !important;
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap');
+
+/* Your colors. Change one here and it changes everywhere. */
+:root {
+  color-scheme: dark;
+  --night: #0d1116;
+  --card: #1b2230;
+  --blue: #4356a2;
+  --pink: #ff8fab;
+  --text: #ffffff;
+  --soft: #c3cade;
+  --side: max(6vw, 20px);
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace !important;
-  font-size: 1rem !important;
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--night); color: var(--text); font: 17px/1.55 Lato, sans-serif; }
+h1, h2, h3, p, ul, ol { margin: 0; }
+h2 { font-size: clamp(30px, 4vw, 44px); font-weight: 900; line-height: 1.1; }
+h3 { font-size: 21px; line-height: 1.25; }
+a { color: inherit; text-underline-offset: 4px; }
+a:hover { color: var(--pink); }
+:focus-visible { outline: 3px solid var(--pink); outline-offset: 3px; }
+
+/* Home */
+.home { position: relative; min-height: 100vh; min-height: 100svh; overflow: hidden; display: flex; flex-direction: column; }
+.background { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; }
+.home nav { display: flex; justify-content: flex-end; gap: 26px; padding: 14px var(--side); }
+.home nav a { padding: 10px 0; text-decoration: none; }
+.hello { flex: 1; display: flex; align-items: center; gap: 40px; padding: 20px var(--side) 26vh calc(var(--side) + 6vw); }
+.hello img { width: 200px; border-radius: 50%; }
+.hello h1 { font-size: clamp(48px, 7vw, 88px); font-weight: 900; line-height: 1; letter-spacing: -0.02em; }
+.role { font-size: 24px; line-height: 1.3; margin: 10px 0 14px; }
+.hello p { max-width: 32em; }
+.links { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; margin-top: 18px; }
+.links a { padding: 10px 0; }
+.links .button { background: var(--pink); color: var(--night); font-weight: 700; padding: 10px 24px; border-radius: 24px; text-decoration: none; }
+.links .button:hover { background: var(--text); }
+
+/* The dots glide to their new place instead of jumping. */
+.dot { opacity: 0.6; transition: transform 0.4s ease-out; }
+
+/* The curve draws itself once when the page opens. */
+.fit { stroke-dasharray: 1; animation: draw 2.4s ease-out; }
+@keyframes draw { from { stroke-dashoffset: 1; } }
+
+@media (max-width: 700px) {
+  .hello { flex-direction: column; align-items: flex-start; justify-content: center; gap: 22px; }
+  .hello img { width: 130px; }
+  .role { font-size: 21px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .fit { animation: none; }
+  .dot { transition: none; }
 }
 
-.main-container {
-  position: relative;
-  background-color: #0d1116;
+/* Projects */
+.projects { padding: 80px 0; }
+.projects-top { display: flex; justify-content: space-between; align-items: center; padding: 0 var(--side); }
+.projects button { width: 48px; height: 48px; margin-left: 10px; border: 0; border-radius: 50%; background: var(--blue); color: var(--text); font-size: 22px; cursor: pointer; }
+.projects button:hover { background: var(--pink); color: var(--night); }
 
-}
-
-a {
-  text-decoration: none;
-}
-
-a:hover {
-  // color: #0077B5; 
-  color: #4356A2;
-  transition: color .15s ease-in-out,background-color .15s ease-in-out,border-color .15s ease-in-out;
-}
-
-p, a, h1, h2, h3, h4, h5, label, button {
-  color: white;
-  font-family: "Lato", sans-serif;
-}
-
-.navigation-bar {
-  justify-content: space-between;
-  background-color: #0d1116;
-
-  button {
-    font-size: 1.1rem;
-    font-family: "Lato", sans-serif;
-    text-transform: initial;
-    padding: 6px 10px;
-  }
-
-  svg {
-    cursor: pointer;
-  }
-}
-
-.navigation-bar-responsive {
-  span, p {
-    color: #0d1116;
-    font-family: "Lato", sans-serif;
-  }
-}
-
-.container {
-  margin-top: 64px;
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-}
-
-.header-image {
-  width: 100%;
-  height: 450px;
-
-  img {
-    width: 100%;
-    height: 450px;
-    object-fit: cover;
-  }
-}
-
-.mobile-menu-top {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 5px;
-  font-weight: bold;
-}
-
-.items-container {
-  padding: 5% 10%;
-  text-align: left;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-}
-
-.light-mode {
-  background-color: #f8f9fa;
-
-  .navigation-bar {
-    background-color: #f8f9fa;
-  }
-
-  p, a, h1, h2, h3, h4, h5, label, button {
-    color: #0d1116;
-  }
-
-  a:hover {
-    color: #4356A2 ;
-    transition: color .15s ease-in-out,background-color .15s ease-in-out,border-color .15s ease-in-out;
-  }
-
-  .navigation-bar svg {
-    color: #0d1116;
-  }
-
-  .about-section {
-    background-image: url("/assets/images/bg-light.png");
-  }
-
-  .skills-container svg {
-    color: #0d1116;
-  }
-
-  .chip {
-    background-color: rgba(0, 0, 0, 0.08);
-    box-shadow: 0px 3px 1px -2px rgba(0, 0, 0, 0.2), 0px 2px 2px 0px rgba(0, 0, 0, 0.14), 0px 1px 5px 0px rgba(0, 0, 0, 0.12);
-  }
-
-  .vertical-timeline::before {
-    background-color: rgba(0, 0, 0, 0.08);
-  }
-
-  .vertical-timeline--animate .vertical-timeline-element-content.bounce-in {
-    box-shadow: 0px 3px 1px -2px rgba(0, 0, 0, 0.2), 0px 2px 2px 0px rgba(0, 0, 0, 0.14), 0px 1px 5px 0px rgba(0, 0, 0, 0.12);
-  }
-
-  .vertical-timeline--two-columns .vertical-timeline-element-content .vertical-timeline-element-date {
-    color: gray;
-  }
-
-  .vertical-timeline-element-content-arrow {
-    border-right: 7px solid rgba(0, 0, 0, 0.08) !important;
-  }
-
-  .flex-chips .chip-title {
-    color: #0d1116;
-  }
-}
-
-@media screen {
-  @media (max-width: 768px) {
-    .items-container {
-      padding: 5% 5%;
-    }
-  }
-}
+/* overflow-x lets the row slide. scroll-snap makes it stop neatly on a card. */
+.row { display: flex; gap: 24px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-left: var(--side); padding: 28px var(--side); scrollbar-color: var(--blue) transparent; }
+.card { flex: none; width: min(340px, 80vw); scroll-snap-align: start; display: flex; flex-direction: column; background: var(--card); border-radius: 18px; overflow: hidden; padding-bottom: 16px; }
+.card img, .no-image { width: 100%; height: 210px; margin-bottom: 18px; }
+.card img { object-fit: cover; }
+.no-image { display: flex; flex-direction: column; justify-content: center; padding: 0 20px; background: var(--blue); font-size: 38px; font-weight: 900; line-height: 1.12; }
+.card h3, .card p, .card a { margin: 0 20px; }
+.card p { margin-top: 8px; color: var(--soft); }
+.card .tools { margin-top: auto; padding-top: 16px; color: var(--pink); font-size: 15px; }
+.card a { padding: 10px 0; align-self: flex-start; }

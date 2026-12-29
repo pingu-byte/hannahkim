@@ -1,0 +1,28 @@
+import { me } from '../content'
+import Background from './Background'
+
+export default function Home() {
+  return (
+    <header className="home" id="home">
+      <Background />
+      <nav>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div className="hello">
+        <img src={me.photo} alt={me.name} />
+        <div>
+          <h1>{me.name}</h1>
+          <p className="role">{me.role}</p>
+          <p>{me.intro}</p>
+          <p className="links">
+            <a className="button" href={me.resume}>Resume</a>
+            <a href={me.github}>GitHub</a>
+            <a href={me.linkedin}>LinkedIn</a>
+          </p>
+        </div>
+      </div>
+    </header>
+  )
+}
