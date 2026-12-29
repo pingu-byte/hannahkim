@@ -20,9 +20,10 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    title: 'Furniture Recognition with LoRA',
-    summary: 'Taught a pretrained ResNet-50 to recognize 20 kinds of furniture by training only 8K parameters. 60.4% accuracy, where guessing gets 5%.',
+    title: 'Object Recognition with LoRA',
+    summary: 'Taught a pretrained ResNet-50 to recognize 20 kinds of objects, from furniture to plush toys and robots, by training only 8K parameters. 60.4% accuracy, where guessing gets 5%.',
     tools: ['PyTorch', 'LoRA', 'SAM 2.1', 'YOLO'],
+    image: './images/mock09.jpeg',
   },
   {
     title: 'CASUAL.AI',
@@ -39,14 +40,16 @@ export const projects: Project[] = [
     link: 'https://thedatabehindthestreams.netlify.app/intro.html',
   },
   {
-    title: 'Booknest',
+    title: 'Nookd',
     summary: 'A reading tracker with an activity heatmap, reading streaks and suggestions based on the books you liked.',
     tools: ['SQLite', 'TF-IDF', 'Open Library'],
+    image: './images/mock11_2.jpg',
   },
   {
     title: 'The Facts Beneath the Crisis',
     summary: 'A crisis information site you can filter by source and disaster type. Automated releases cut deploy time by 40%.',
     tools: ['Docker', 'Flask', 'MLflow'],
+    image: './images/mock10_3.jpg',
   },
   {
     title: 'Watts & Whys',
@@ -88,7 +91,7 @@ export const projects: Project[] = [
     summary: 'Exploring customer itineraries through nested lists.',
     tools: ['Data structures'],
     image: './images/mock08.png',
-    link: 'https://dsan5500.netlify.app/linked_list.html',
+    link: 'https://dsan5500.netlify.app/introduction',
   },
 ]
 
@@ -100,7 +103,7 @@ export const experience = [
     number: '100K+',
     numberLabel: 'video frames processed',
     points: [
-      'Engineered a vision pipeline that finds objects with YOLO and cuts them out with SAM 2.1.',
+      'Built a vision pipeline that finds and cuts out objects with YOLO and SAM\u00A02.1.',
       'Wrote LoRA from scratch in PyTorch, with a trained adapter of only 33 KB.',
     ],
   },
