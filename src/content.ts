@@ -101,7 +101,7 @@ export const experience = [
     title: 'Data Scientist',
     place: 'Massive Data Institute, Georgetown University',
     number: '100K+',
-    numberLabel: 'video frames processed',
+    numberLabel: 'image data processed',
     points: [
       'Built a vision pipeline that finds and cuts out objects with YOLO and SAM\u00A02.1.',
       'Wrote LoRA from scratch in PyTorch, with a trained adapter of only 33 KB.',
