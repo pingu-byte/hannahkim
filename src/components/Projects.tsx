@@ -7,7 +7,7 @@ export default function Projects() {
 
   // Slide by one card: 1 goes right, -1 goes left.
   function slide(direction: number) {
-    row.current?.scrollBy({ left: direction * 364, behavior: 'smooth' })
+    row.current?.scrollBy({ left: direction * 300, behavior: 'smooth' })
   }
 
   return (
