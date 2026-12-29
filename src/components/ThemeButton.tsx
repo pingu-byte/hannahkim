@@ -4,7 +4,7 @@ import LightModeIcon from '@mui/icons-material/LightMode'
 
 export default function ThemeButton() {
   // Start with whatever the visitor chose last time.
-  const [light, setLight] = useState(localStorage.getItem('theme') === 'light')
+  const [light, setLight] = useState(false)
 
   // When the choice changes, update the page and remember it.
   useEffect(() => {
