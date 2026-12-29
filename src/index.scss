@@ -39,6 +39,7 @@ a:hover { color: var(--pink); }
 .light .card { border: 1px solid #dfe3ee; }
 .light .no-image, .light .projects button { color: #ffffff; }
 .light .number span, .light .dates, .light .school p { color: var(--soft); }
+.light .card:hover { background: #ffffff; box-shadow: 0 10px 24px rgba(26, 32, 51, 0.16); }
 
 /* Home */
 .home { position: relative; min-height: 100vh; min-height: 100svh; overflow: hidden; display: flex; flex-direction: column; }
