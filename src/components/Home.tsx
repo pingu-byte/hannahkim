@@ -1,5 +1,6 @@
 import { me } from '../content'
 import Background from './Background'
+import ThemeButton from './ThemeButton'
 
 export default function Home() {
   return (
@@ -9,6 +10,7 @@ export default function Home() {
         <a href="#projects">Projects</a>
         <a href="#experience">Experience</a>
         <a href="#contact">Contact</a>
+        <ThemeButton />
       </nav>
       <div className="hello">
         <img src={me.photo} alt={me.name} />
