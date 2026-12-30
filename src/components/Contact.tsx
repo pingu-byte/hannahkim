@@ -10,7 +10,7 @@ export default function Contact() {
         <a href={me.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>
         <a href={me.resume} target="_blank" rel="noreferrer">Resume</a>
       </p>
-      <p className="copyright">© 2026 Hannah Kim</p>
+      <p className="copyright">© 2026 Hannah Kim. All rights reserved.</p>
     </footer>
   )
 }

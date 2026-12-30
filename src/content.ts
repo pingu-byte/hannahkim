@@ -31,7 +31,7 @@ export const projects: Project[] = [
     summary: 'A team project that recommends outfits from your own wardrobe and explains each choice in plain language.',
     tools: ['FastAPI', 'RAG', 'FAISS'],
     image: './images/mock01.png',
-    link: 'https://keyvanip.github.io/CASUAL.AI/',
+    link: 'https://wearwise-production-48342712.up.railway.app/',
   },
   {
     title: 'The Data Behind the Stream',
